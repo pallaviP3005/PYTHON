@@ -1,10 +1,10 @@
-# math-module
 import math
+print("enter pi value",math.pi)
+p =1000
+t = 15
+r = 87
 
-print("Value of Pi:", math.pi)
-
-print("Square root of 25:", math.sqrt(25))
-
-print("Cosine of 0:", math.cos(0))
-
-print("Sine of 0:", math.sin(0))
+print("simple intrest ",(p*t*r)/100)
+print("sqaure root",math.sqrt(30))
+print("cosine",math.cos(0))
+print("sine",math.sin(1))
