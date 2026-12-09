@@ -1,16 +1,15 @@
-# datatypes
-a = 10
-b = 'A'
-c = 10.5
-d = "Python Programming"
+a = 20
+print("integer",a)
+b = 'x'
+print("character",b)
+c = 1098.987
+print("float",c)
+d = "pallavi"
+print("string",d)
+print(type(a))
 
-print("Integer value:", a)
-print("Character value:", b)
-print("Float value:", c)
-print("String value:", d)
+print(type(b))
 
+print(type(c))
 
-print("Data type:", type(a))
-print("Data type:", type(b))
-print("Data type:", type(c))
-print("Data type:", type(d))
+print(type(d))
